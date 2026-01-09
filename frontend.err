@@ -1,0 +1,88 @@
+(node:18796) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+ ⨯ ./src/app/page.tsx:5:0
+Module not found: Can't resolve '@/lib/auth'
+[0m [90m 3 |[39m [36mimport[39m { useEffect } [36mfrom[39m [32m'react'[39m[33m;[39m[0m
+[0m [90m 4 |[39m [36mimport[39m { useRouter } [36mfrom[39m [32m'next/navigation'[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m { isAuthenticated } [36mfrom[39m [32m'@/lib/auth'[39m[33m;[39m[0m
+[0m [90m 6 |[39m[0m
+[0m [90m 7 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mHome[39m() {[0m
+[0m [90m 8 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
+ ⨯ ./src/app/page.tsx:5:0
+Module not found: Can't resolve '@/lib/auth'
+[0m [90m 3 |[39m [36mimport[39m { useEffect } [36mfrom[39m [32m'react'[39m[33m;[39m[0m
+[0m [90m 4 |[39m [36mimport[39m { useRouter } [36mfrom[39m [32m'next/navigation'[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m { isAuthenticated } [36mfrom[39m [32m'@/lib/auth'[39m[33m;[39m[0m
+[0m [90m 6 |[39m[0m
+[0m [90m 7 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mHome[39m() {[0m
+[0m [90m 8 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
+ ⨯ ./src/app/page.tsx:5:0
+Module not found: Can't resolve '@/lib/auth'
+[0m [90m 3 |[39m [36mimport[39m { useEffect } [36mfrom[39m [32m'react'[39m[33m;[39m[0m
+[0m [90m 4 |[39m [36mimport[39m { useRouter } [36mfrom[39m [32m'next/navigation'[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m { isAuthenticated } [36mfrom[39m [32m'@/lib/auth'[39m[33m;[39m[0m
+[0m [90m 6 |[39m[0m
+[0m [90m 7 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mHome[39m() {[0m
+[0m [90m 8 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
+ ⨯ ./src/app/page.tsx:5:0
+Module not found: Can't resolve '@/lib/auth'
+[0m [90m 3 |[39m [36mimport[39m { useEffect } [36mfrom[39m [32m'react'[39m[33m;[39m[0m
+[0m [90m 4 |[39m [36mimport[39m { useRouter } [36mfrom[39m [32m'next/navigation'[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m { isAuthenticated } [36mfrom[39m [32m'@/lib/auth'[39m[33m;[39m[0m
+[0m [90m 6 |[39m[0m
+[0m [90m 7 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mHome[39m() {[0m
+[0m [90m 8 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
+ ⨯ ./src/context/AuthContext.tsx:5:0
+Module not found: Can't resolve '@/lib/api'
+[0m [90m 3 |[39m [36mimport[39m [33mReact[39m[33m,[39m { createContext[33m,[39m useContext[33m,[39m useState[33m,[39m useEffect } [36mfrom[39m [32m'react'[39m[33m;[39m[0m
+[0m [90m 4 |[39m [36mimport[39m { useRouter } [36mfrom[39m [32m'next/navigation'[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m { api[33m,[39m getErrorMessage } [36mfrom[39m [32m'@/lib/api'[39m[33m;[39m[0m
+[0m [90m 6 |[39m [36mimport[39m { getUser[33m,[39m setUser[33m,[39m setToken[33m,[39m logout [36mas[39m authLogout[33m,[39m isAuthenticated } [36mfrom[39m [32m'@/lib/auth'[39m[33m;[39m[0m
+[0m [90m 7 |[39m [36mimport[39m { [33mSignupData[39m[33m,[39m [33mSigninData[39m } [36mfrom[39m [32m'@/types/user'[39m[33m;[39m[0m
+[0m [90m 8 |[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ ./src/components/TaskItem.tsx:5:0
+Module not found: Can't resolve '@/lib/datetime'
+[0m [90m 3 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m[0m
+[0m [90m 4 |[39m [36mimport[39m { [33mTask[39m } [36mfrom[39m [32m'@/types/task'[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m { formatDateTime[33m,[39m isOverdue[33m,[39m isUpcoming } [36mfrom[39m [32m'@/lib/datetime'[39m[33m;[39m[0m
+[0m [90m 6 |[39m[0m
+[0m [90m 7 |[39m [36minterface[39m [33mTaskItemProps[39m {[0m
+[0m [90m 8 |[39m   task[33m:[39m [33mTask[39m[33m;[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/components/TaskList.tsx
+./src/app/tasks/page.tsx
+ ⨯ ./src/components/TaskItem.tsx:5:0
+Module not found: Can't resolve '@/lib/datetime'
+[0m [90m 3 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m[0m
+[0m [90m 4 |[39m [36mimport[39m { [33mTask[39m } [36mfrom[39m [32m'@/types/task'[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m { formatDateTime[33m,[39m isOverdue[33m,[39m isUpcoming } [36mfrom[39m [32m'@/lib/datetime'[39m[33m;[39m[0m
+[0m [90m 6 |[39m[0m
+[0m [90m 7 |[39m [36minterface[39m [33mTaskItemProps[39m {[0m
+[0m [90m 8 |[39m   task[33m:[39m [33mTask[39m[33m;[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/components/TaskList.tsx
+./src/app/tasks/page.tsx

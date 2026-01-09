@@ -1,0 +1,7 @@
+ ⚠ Port 3000 is in use, trying 3001 instead.
+[Error: EPERM: operation not permitted, open 'C:\Users\Noman Traders\Documents\GitHub\Hackathon2_CRUD_task_with_agent\frontend\.next\trace'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\Noman Traders\\Documents\\GitHub\\Hackathon2_CRUD_task_with_agent\\frontend\\.next\\trace'
+}

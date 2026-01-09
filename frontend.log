@@ -1,0 +1,21 @@
+
+> todo-frontend@2.0.0 dev
+> next dev
+
+   ▲ Next.js 14.0.4
+   - Local:        http://localhost:3000
+   - Environments: .env.local
+
+ ✓ Ready in 11.2s
+ ○ Compiling / ...
+ ✓ Compiled /_error in 3s (384 modules)
+ ○ Compiling /not-found ...
+ ✓ Compiled /not-found in 2.4s (765 modules)
+   Reload env: .env.local
+ ○ Compiling / ...
+ ✓ Compiled / in 2.7s (769 modules)
+ ○ Compiling /signin ...
+ ✓ Compiled /signin in 762ms (815 modules)
+ ○ Compiling /signup ...
+ ✓ Compiled /signup in 884ms (821 modules)
+ ○ Compiling /tasks ...
